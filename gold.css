@@ -1,0 +1,32 @@
+h2{
+	font-size: 80pt;
+	text-align: center;
+}
+h1{
+	font-size: 50;
+	text-align: center;
+}	
+
+.vend-sans {
+  font-family: "Vend Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-size: 25pt;
+}
+
+.google-sans-flex- {
+  font-family: "Google Sans Flex", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "GRAD" 0,
+    "ROND" 0;
+     font-size: 25pt;
+}
+body{
+  background-color: #f1acad;
+}
